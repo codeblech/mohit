@@ -44,7 +44,7 @@ const DEFAULT_IMAGES: ImageItem[] = [
     };
   }),
   ...Array.from({ length: 6 }, (_, i) => {
-    const filename = `${i + 1}.avif`;
+    const filename = `${i + 1}.jpg`;
     return {
       src: `https://raw.githubusercontent.com/codeblech/mohit/main/public/images/airbnb/${filename}`,
       alt: `Airbnb ${i + 1}`,
