@@ -14,10 +14,9 @@ export const imageCaptions: Record<string, string> = {
   "11.webp": "Pretty corner with a huge north-facing window. There's a balcony just outside this door.",
   "12.webp":
     "Pretty little corner in the room. The lamp and the corner cabinet are not part of the rental. I bought them myself.",
-  "10.webp": "View from the south-side balcony door of the room.",
-  "13.webp": "View from the north-side balcony door of the room.",
+  "13.webp": "View from the south-side balcony door of the room.",
   "14.webp": "View from the north-side balcony door of the room.",
-  "15.webp": "View from the south-side balcony which is accessible from the room.",
+  "15.webp": "View from the north-side balcony door of the room.",
   "16.webp":
     "View from the south-side balcony which is accessible from the room.",
   "17.webp":

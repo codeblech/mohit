@@ -12,6 +12,14 @@ dist
 dist-ssr
 *.local
 
+# Cloudflare Wrangler
+.wrangler/
+.dev.vars
+
+# Local source assets (not deployed, not tracked in git)
+public/images/original/
+public/videos/original/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
